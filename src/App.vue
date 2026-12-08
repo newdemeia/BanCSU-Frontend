@@ -100,7 +100,7 @@ function logout() {
         </RouterLink>
 
         <div class="side-caption">
-          {{ bank.isAdmin ? 'ADMIN CONSOLE' : 'BANKING MENU' }}
+          {{ bank.isAdmin ? 'ADMIN' : 'BANKING MENU' }}
         </div>
 
         <RouterLink

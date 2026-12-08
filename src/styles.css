@@ -2919,3 +2919,15 @@ th {
     max-width: 260px;
   }
 }
+.role-selection-background {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      rgba(12, 35, 22, 0.62),
+      rgba(12, 35, 22, 0.72)
+    ),
+    url('/images/csu-campus.webp') center / cover no-repeat;
+}

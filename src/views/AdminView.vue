@@ -517,7 +517,7 @@ provide('adminFeatureContext', {
     ======================================= -->
     <header class="page-heading admin-page-heading">
       <div>
-        <span class="eyebrow">ADMIN CONSOLE</span>
+        <span class="eyebrow">ADMIN</span>
 
         <h1>{{ title }}</h1>
 
